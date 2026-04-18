@@ -18,7 +18,7 @@
     "require" : {
         "php": "^7.1|^7.2",
         "thebuggenie/b2db" : "^3.0",
-        "swiftmailer/swiftmailer" : "4.2.*",
+        "swiftmailer/swiftmailer" : "6.2.*",
         "webit/eval-math" : "^1.0",
         "mustangostang/spyc": "0.5.*",
         "realityking/pchart": "dev-master",
